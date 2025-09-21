@@ -70,7 +70,7 @@ python src/03_standardize.py --sample --sample-size 100
 ```
 
 ## Project Structure
-
+```
 mammography-pipeline/
 ├── README.md            # This file
 ├── requirements.txt     # Python dependencies
@@ -90,7 +90,7 @@ mammography-pipeline/
 │   └── splits/          # Train/val/test splits
 └── tests/               
     └── test_pipeline.py
-
+```
 
 ## Output Format
 
