@@ -1,0 +1,43 @@
+{
+  "cbis_ddsm": {
+    "status": "completed",
+    "issues": [
+      "Small images detected: (137, 113) (might be crops or thumbnails)",
+      "Small images detected: (292, 264) (might be crops or thumbnails)",
+      "Small images detected: (169, 153) (might be crops or thumbnails)",
+      "Small images detected: (329, 329) (might be crops or thumbnails)",
+      "Small images detected: (193, 153) (might be crops or thumbnails)",
+      "Small images detected: (211, 199) (might be crops or thumbnails)",
+      "Small images detected: (422, 451) (might be crops or thumbnails)"
+    ]
+  },
+  "mini_mias": {
+    "status": "completed",
+    "issues": []
+  },
+  "cmmd": {
+    "status": "completed",
+    "issues": []
+  },
+  "inbreast": {
+    "status": "completed",
+    "issues": []
+  },
+  "vindr": {
+    "status": "completed",
+    "issues": [
+      "No metadata files found"
+    ]
+  },
+  "dmid": {
+    "status": "completed",
+    "issues": []
+  },
+  "kau_bcmd": {
+    "status": "completed",
+    "issues": [
+      "No metadata files found",
+      "Small images detected: (578, 467) (might be crops or thumbnails)"
+    ]
+  }
+}

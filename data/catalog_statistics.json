@@ -1,0 +1,186 @@
+{
+  "total_images": 32191,
+  "total_patients": 10079,
+  "datasets": {
+    "cbis_ddsm": {
+      "images": 2857,
+      "patients": 1460,
+      "pathology_distribution": {
+        "benign": 1588,
+        "malignant": 1269
+      },
+      "view_distribution": {
+        "U": 2857
+      },
+      "laterality_distribution": {
+        "U": 2857
+      }
+    },
+    "mini_mias": {
+      "images": 322,
+      "patients": 322,
+      "pathology_distribution": {
+        "normal": 207,
+        "benign": 63,
+        "malignant": 52
+      },
+      "view_distribution": {
+        "U": 322
+      },
+      "laterality_distribution": {
+        "U": 322
+      }
+    },
+    "cmmd": {
+      "images": 5202,
+      "patients": 1775,
+      "pathology_distribution": {
+        "malignant": 4094,
+        "benign": 1108
+      },
+      "view_distribution": {
+        "U": 5202
+      },
+      "laterality_distribution": {
+        "U": 5202
+      }
+    },
+    "inbreast": {
+      "images": 410,
+      "patients": 410,
+      "pathology_distribution": {
+        "normal": 287,
+        "malignant": 100,
+        "benign": 23
+      },
+      "view_distribution": {
+        "CC": 217,
+        "ML": 193
+      },
+      "laterality_distribution": {
+        "L": 209,
+        "R": 201
+      }
+    },
+    "vindr": {
+      "images": 20000,
+      "patients": 5000,
+      "pathology_distribution": {
+        "normal": 18082,
+        "malignant": 988,
+        "benign": 930
+      },
+      "view_distribution": {
+        "U": 17809,
+        "CC": 2191
+      },
+      "laterality_distribution": {
+        "U": 20000
+      }
+    },
+    "dmid": {
+      "images": 1022,
+      "patients": 511,
+      "pathology_distribution": {
+        "normal": 400,
+        "benign": 308,
+        "malignant": 244,
+        "unknown": 70
+      },
+      "view_distribution": {
+        "U": 1022
+      },
+      "laterality_distribution": {
+        "U": 1022
+      }
+    },
+    "kau_bcmd": {
+      "images": 2378,
+      "patients": 601,
+      "pathology_distribution": {
+        "normal": 1865,
+        "benign": 387,
+        "malignant": 126
+      },
+      "view_distribution": {
+        "CC": 1190,
+        "MLO": 1188
+      },
+      "laterality_distribution": {
+        "R": 1195,
+        "L": 1183
+      }
+    }
+  },
+  "overall_pathology": {
+    "normal": 20841,
+    "malignant": 6873,
+    "benign": 4407,
+    "unknown": 70
+  },
+  "splits": {
+    "train": {
+      "images": 22502,
+      "patients": 7055,
+      "pathology_distribution": {
+        "normal": 14487,
+        "malignant": 4919,
+        "benign": 3042,
+        "unknown": 54
+      },
+      "datasets": {
+        "vindr": 13956,
+        "cmmd": 3752,
+        "cbis_ddsm": 1942,
+        "kau_bcmd": 1626,
+        "dmid": 718,
+        "inbreast": 286,
+        "mini_mias": 222
+      }
+    },
+    "val": {
+      "images": 4837,
+      "patients": 1512,
+      "pathology_distribution": {
+        "normal": 3174,
+        "malignant": 974,
+        "benign": 679,
+        "unknown": 10
+      },
+      "datasets": {
+        "vindr": 3008,
+        "cmmd": 718,
+        "cbis_ddsm": 464,
+        "kau_bcmd": 374,
+        "dmid": 156,
+        "inbreast": 73,
+        "mini_mias": 44
+      }
+    },
+    "test": {
+      "images": 4852,
+      "patients": 1512,
+      "pathology_distribution": {
+        "normal": 3180,
+        "malignant": 980,
+        "benign": 686,
+        "unknown": 6
+      },
+      "datasets": {
+        "vindr": 3036,
+        "cmmd": 732,
+        "cbis_ddsm": 451,
+        "kau_bcmd": 378,
+        "dmid": 148,
+        "mini_mias": 56,
+        "inbreast": 51
+      }
+    }
+  },
+  "data_quality": {
+    "images_with_unknown_pathology": 70,
+    "percentage_unknown": 0.21745208288030818,
+    "images_with_unknown_view": 27212,
+    "images_with_unknown_laterality": 29403
+  }
+}

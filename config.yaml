@@ -1,0 +1,121 @@
+# Mammography Pipeline Configuration
+# Excluding RSNA dataset as per requirements
+
+datasets:
+  cbis_ddsm:
+    kaggle: "awsaf49/cbis-ddsm-breast-cancer-image-dataset"
+    format: "jpg"
+    has_metadata: true
+    metadata_files:
+      - "Mass-Training-Description.csv"
+      - "Mass-Test-Description.csv" 
+      - "Calc-Training-Description.csv"
+      - "Calc-Test-Description.csv"
+    description: "CBIS-DDSM (Curated Breast Imaging Subset of DDSM)"
+    
+  mini_mias:
+    kaggle: "kmader/mias-mammography"
+    format: "png"
+    has_metadata: true
+    metadata_file: "Info.txt"
+    description: "Mini-MIAS Database"
+    
+  cmmd:
+    kaggle: "tommyngx/cmmd2022"
+    format: "dicom"
+    has_metadata: true
+    metadata_file: "CMMD_clinicaldata_revision.xlsx"
+    description: "Chinese Mammography Database (CMMD)"
+    
+  inbreast:
+    kaggle: "ramanathansp20/inbreast-dataset"
+    format: "mixed"  # Contains both DICOM and PNG
+    has_metadata: true
+    metadata_file: "INbreast.csv"
+    description: "INbreast Database"
+    
+  vindr:
+    kaggle: "shantanughosh/vindr-mammogram-dataset-dicom-to-png"
+    format: "png"
+    has_metadata: true
+    metadata_files:
+      - "finding_annotations.csv"
+      - "breast-level_annotations.csv"
+    description: "VinDr-Mammo Dataset"
+    
+  dmid:
+    kaggle: "orvile/dmid-breast-cancer-mammography-dataset-png"
+    format: "png"
+    has_metadata: true
+    metadata_file: "metadata.csv"  # To be verified during exploration
+    description: "DMID Breast Cancer Mammography Dataset"
+    
+  kau_bcmd:
+    kaggle: "orvile/kau-bcmd-mamography-dataset"
+    format: "png"
+    has_metadata: true
+    metadata_file: "metadata.csv"  # To be verified during exploration
+    description: "KAU-BCMD Mammography Dataset"
+
+# Processing parameters
+processing:
+  target_size: 1024
+  target_format: "png16"
+  padding_color: 0
+  interpolation: "lanczos"
+  min_valid_pixels: 1000  # Minimum non-black pixels for valid image
+  
+# Pathology label mapping
+pathology_mapping:
+  malignant:
+    - "malignant"
+    - "cancer"
+    - "positive"
+    - "m"
+    - "1"  # Some datasets use 1 for malignant
+    - "carcinoma"
+    - "malign"
+  benign:
+    - "benign"
+    - "b"
+    - "0"  # Some datasets use 0 for benign
+    - "negative"
+    - "benign_mass"
+    - "benign_calcification"
+    - "benign_without_callback"  # CBIS-DDSM specific
+  normal:
+    - "normal"
+    - "n"
+    - "healthy"
+    - "no_finding"
+    - "negative"
+    - "norm"
+    
+# BI-RADS to pathology mapping
+birads_mapping:
+  "0": "unknown"  # Need additional imaging
+  "1": "normal"   # Negative
+  "2": "normal"   # Benign finding
+  "3": "benign"   # Probably benign
+  "4": "malignant"  # Suspicious
+  "4a": "malignant"
+  "4b": "malignant"
+  "4c": "malignant"
+  "5": "malignant"  # Highly suggestive of malignancy
+  "6": "malignant"  # Known biopsy-proven malignancy
+
+# Paths
+paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  catalog: "data/catalog.csv"
+  exploration_reports: "exploration"
+  logs: "logs"
+  
+# Split configuration
+split_config:
+  train_ratio: 0.7
+  val_ratio: 0.15
+  test_ratio: 0.15
+  random_seed: 42
+  stratify: true  # Stratify by pathology label

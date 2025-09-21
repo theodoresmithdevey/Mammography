@@ -1,0 +1,20 @@
+# Mammography Dataset Pipeline Requirements
+# Python 3.8+
+
+# Core data processing
+numpy==2.2.6
+pandas==2.3.2
+scikit-learn==1.7.1
+
+# Image processing
+Pillow>=10.0.0
+opencv-python==4.12.0.88
+pydicom==3.0.1
+
+# Data loading and utilities
+pyyaml>=6.0
+tqdm==4.67.1
+openpyxl==3.1.5  # For Excel file handling (CMMD dataset)
+
+# Kaggle API for dataset downloads
+kaggle==1.7.4.5
